@@ -1,0 +1,212 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMGB/xuMfIOVZ18KJGAvMK0",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/MarcusVinicius04/ARQUIVOS-CURSO-AN-LISE-E-DESENVOLVIMENTO-DE-SISTEMAS/blob/main/ATIVIDADE%20PR%C3%81TICA%20AULA%20INTRODUT%C3%93RIA%20L%C3%93GICA%20DE%20PROGRAMA%C3%87%C3%83O\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "nome = input(\"Digite um nome\")\n",
+        "print(nome)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xAOOQ9AG0Ann",
+        "outputId": "d29bbbf0-33c7-4ce4-98cd-cd1a320f241a"
+      },
+      "execution_count": 31,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Digite um nome Marcus\n",
+            " Marcus\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print (nome)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ewluzNP20A6O",
+        "outputId": "1210aa23-7fae-4d98-c118-b1bed1de90c6"
+      },
+      "execution_count": 32,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            " Marcus\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#F-String\n",
+        "print(f\"Olá {nome}, tudo bem?\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "XNB3uUaA0BBJ",
+        "outputId": "41524e43-c9bd-44ed-be30-92564ee2e886"
+      },
+      "execution_count": 33,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Olá  Marcus, tudo bem?\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#F-string\n",
+        "print(f\"Está tudo bem, comecei a estudar programação e estou gostando muito dessa disciplina :)\" )"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "n_4QhZ0k0BD7",
+        "outputId": "e688883a-56d4-4551-ed00-379849b16572"
+      },
+      "execution_count": 37,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Está tudo bem, comecei a estudar programação e estou gostando muito dessa disciplina :)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "6RFsMeW90BMI"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "Nota_1 = int(input(\"Digite a nota 1\"))\n",
+        "Nota_2 = int(input(\"Digite a nota 2\"))\n",
+        "Nota_3 = int(input(\"Digite a nota 3\"))\n",
+        "Nota_4 = int(input(\"Digite a nota 4\"))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "b-QoWjQj7SoY",
+        "outputId": "7b7de669-3711-44a5-afca-8ea174d4e0e1"
+      },
+      "execution_count": 43,
+      "outputs": [
+        {
+          "name": "stdout",
+          "output_type": "stream",
+          "text": [
+            "Digite a nota 1 5\n",
+            "Digite a nota 2 7\n",
+            "Digite a nota 3 9\n",
+            "Digite a nota 4 8\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#condição para a aprovação do aluno\n",
+        "média = (Nota_1 + Nota_2 + Nota_3 + Nota_4)/4\n",
+        "\n",
+        "if média >= 6:\n",
+        "    situação =\"Aprovado\"\n",
+        "else:\n",
+        "    situação =\"Reprovado\""
+      ],
+      "metadata": {
+        "id": "GI2z--US8o3v"
+      },
+      "execution_count": 60,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [],
+      "metadata": {
+        "id": "fwk_W8L_0Bho"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#dadas as notas mostramos a média final e a situação do aluno.\n",
+        "print(f\"A média final do aluno é {média} e sua situação é {situação}\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "EcFRgLcM0FrR",
+        "outputId": "2f2137db-091d-4d17-b517-7928b3671f72"
+      },
+      "execution_count": 62,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "A média final do aluno é 7.25 e sua situação é Aprovado\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
